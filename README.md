@@ -1,6 +1,6 @@
 # windows-security-monitoring-lab
 
-# Windows Security Monitoring Lab
+
 
 **Project Type:** Personal Cybersecurity Project  
 **Focus:** Windows Security Monitoring, Log Analysis, and Incident Investigation  
